@@ -4,7 +4,7 @@
   --navy: #0d1728;
   --navy-2: #101c2f;
   --panel: #111d30;
-  --gold: #ffd36a;
+  --gold: gold;
   --text: #edf3f8;
   --muted: #9da7b7;
   --line: #26344a;
@@ -160,13 +160,13 @@ a {
   gap: 12px;
   font-size: 12px;
   font-weight: 700;
-  color: #fbd204;
+  color: gold;
 }
 
 
 
 .lets-talk span {
-  color: #fbd204;
+  color: gold;
   display: grid;
   place-items: center;
   font-size: 16px;
@@ -221,7 +221,7 @@ a {
 }
 
 .hero h1 span {
-  color: #ffd873;
+  color: gold;
 }
 
 .hero-copy {
@@ -501,7 +501,7 @@ a {
 .skill-icon {
   width: 33px;
   height: 33px;
-  color: rgb(255, 221, 0);
+  color: gold;
   margin-bottom: 8px;
   display: grid;
   place-items: center;
@@ -509,14 +509,14 @@ a {
 }
 
 .code-icon {
-  border: 1px solid rgb(255, 221, 0);
+  border: 1px solid gold;
   border-radius: 2px;
   font-size: 14px;
   font-weight: 700;
 }
 
 .js-icon {
-  border: 1.5px solid rgb(255, 221, 0);
+  border: 1.5px solid gold;
   border-radius: 2px;
   font-size: 18px;
   font-weight: 700;
@@ -531,8 +531,8 @@ a {
 }
 
 .ps-icon {
-  border: 1px solid rgb(255, 221, 0);
-  color: rgb(255, 221, 0);
+  border: 1px solid gold;
+  color: gold;
   font-size: 21px;
   font-weight: 700;
   border-radius: 2px;
@@ -751,7 +751,7 @@ a {
   border: 1px solid #575758;
   display: grid;
   place-items: center;
-  color: #d4a017;
+  color: gold;
   font-size: 13px;
   border-radius: 50%;
 }
